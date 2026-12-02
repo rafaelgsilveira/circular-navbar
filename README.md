@@ -1,4 +1,5 @@
 Circular Navbar (Menu Circular)
+
 Um componente de navegação radial e interativo onde os itens são distribuídos geometricamente ao redor de um botão central, ideal para interfaces modernas e menus de acesso rápido.
 
 🔗 Demonstração em produção: trilegria.com.br
