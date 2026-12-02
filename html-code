@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device.width, initial-scale=1.0">
+    <title>Circular Navigation Bar</title>
+    <style>
+        @font-face {
+            font-family: 'DKLemon';
+            src:
+                    url('DK Lemon Yellow Sun.otf')
+                    format('opentype');
+            font-weight: normal;
+            font-style: normal;
+        }
+        ul{
+            list-style: none;
+        }
+        a{
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 25px;
+            font-weight: 500;
+        }
+        body{
+            font-family: "DKLemon";
+        }
+        .site{
+            display: flex;
+            align-items: center;
+            justify-content: left;
+        }
+        .container{
+            background-image: url("MCT_new_spin400x400px.png");
+            width: 400px;
+            height: 400px;
+        }
+        nav{
+            position: relative;
+            display: flex;
+            justify-content: flex-end;
+        }
+        nav ul.submenu{
+            position: absolute;
+            top: 135px;
+            right: 4em;
+            width: 295px;
+        }
+        nav ul.submenu li{
+            --item: 1;
+            position: absolute;
+            width: 160px;
+            height: 100px;
+            transform: rotate(calc((360deg/12)*var(--item))); /*DEPOIMENTOS*/
+            transform-origin: right center;
+            display: flex;
+            align-items: center;
+        }
+        nav ul li:nth-child(2){     /*MOMENTOS ESPECIAIS*/
+            --item: 2
+        }
+        nav ul li:nth-child(3){     /*LOCALIZAÇÃO*/
+            --item: 3
+        }
+        nav ul li:nth-child(4){     /*CONTATO*/
+            --item: 4
+        }
+        nav ul li:nth-child(5){     /*QUEM SOMOS*/
+            --item: 5
+        }
+        nav ul li:nth-child(6){     /*ESPAÇO*/
+            --item: 6
+        }
+        nav ul li:nth-child(7){     /*ATRAÇÕES*/
+            --item: 7
+        }
+        nav ul li:nth-child(8){     /*GASTRONOMIA*/
+            --item: 8
+        }
+        nav ul li:nth-child(9){     /*CARDÁPIO*/
+            --item: 9
+        }
+        nav ul li:nth-child(10){     /*DECORAÇÃO*/
+            --item: 10
+        }
+        nav ul li:nth-child(11){     /*PACOTES*/
+            --item: 11
+        }
+        nav ul li:nth-child(12){     /*LET'S PARTY*/
+            --item: 12
+        }
+        nav ul li a{
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+        nav ul li a span{
+            position: relative;
+            right: 100%;
+            text-align: right;
+            font-size: 25px;
+        }
+        nav ul li:nth-child(1) a span{   /*DEPOIMENTOS*/
+            transform: rotate(0deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(2) a span{   /*MOMENTOS ESPECIAIS*/
+            transform: rotate(0deg);
+            margin-right: -60px;
+        }
+        nav ul li:nth-child(3) a span{   /*LOCALIZAÇÃO*/
+            transform: rotate(0deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(4) a span{ /*CONTATO*/
+            transform: rotate(180deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(5) a span{   /*QUEM SOMOS*/
+            transform: rotate(180deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(6) a span{   /*ESPAÇO*/
+            transform: rotate(180deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(7) a span{   /*ATRAÇÕES*/
+            transform: rotate(180deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(8) a span{   /*GASTRONOMIA*/
+            transform: rotate(180deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(9) a span{   /*CARDÁPIO*/
+            transform: rotate(180deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(10) a span{   /*DECORAÇÃO*/
+            transform: rotate(0deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(11) a span{   /*PACOTES*/
+            transform: rotate(0deg);
+            margin-right: -100px;
+        }
+        nav ul li:nth-child(12) a span { /*LET'S PARTY*/
+            transform: rotate(0deg);
+            margin-right: -100px;
+        }
+        nav ul li a:hover span{
+            color: #EE3050;
+        }
+
+
+    </style>
+</head>
+
+
+
+
+
+
+<body>
+<div id="page" class="site">
+    <div class="container">
+        <nav>
+            <ul class="submenu">
+                <li><a href="https://trilegria.com.br/#depoimentos1"><span>DEPOIMENTOS</span></a></li>
+                <li><a href="https://trilegria.com.br/#momentos1"><span>MOMENTOS<br>ESPECIAIS</span></a></li>
+                <li><a href="https://trilegria.com.br/localizacao/"><span>LOCALIZAÇÃO</span></a></li>
+                <li><a href="https://trilegria.com.br/contato/"><span>CONTATO</span></a></li>
+                <li><a href="https://trilegria.com.br/quem-somos/"><span>QUEM SOMOS</span></a></li>
+                <li><a href="https://trilegria.com.br/o-espaco/#espaco1/"><span>ESPAÇO</span></a></li>
+                <li><a href="https://trilegria.com.br/atracoes/#atracoes1"><span>ATRAÇÕES</span></a></li>
+                <li><a href="https://trilegria.com.br/gastronomia/#gastronomia1"><span>GASTRONOMIA</span></a></li>
+                <li><a href="https://trilegria.com.br/cardapio/#cardapio1"><span>CARDÁPIO</span></a></li>
+                <li><a href="https://trilegria.com.br/decoracao/#decoracao1"><span>DECORAÇÃO</span></a></li>
+                <li><a href="https://trilegria.com.br/pacotes/"><span>PACOTES</span></a></li>
+                <li><a href="https://trilegria.com.br/lets-party/"><span>LET'S PARTY</span></a></li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+</body>
+</html>
